@@ -1,10 +1,10 @@
-# GitHub Hiring Review: a skill for Claude
+# GitHub Job Ready: a skill for Claude
 
 **Find out what a hiring manager sees on your GitHub, and fix it before they do.**
 
 Claude reviews your profile and code, scores them, makes the improvements you approve, and tells you which job levels to apply for.
 
-**Status:** peer testing. Expect rough edges.
+**Status:** early release. Expect rough edges.
 
 ## How it helps you
 
@@ -53,7 +53,7 @@ It does not invent experience or results, and it cannot promise interviews.
 - To let Claude make changes: a browser Claude can use, such as the one in the Claude desktop app or Claude in Chrome. Without one, Claude gives you the text and steps to apply yourself.
 
 ## Install
-1. Download [`github-hiring-review.zip`](github-hiring-review.zip) (use "Download raw file"). Do not unzip it.
+1. Download [`github-job-ready.zip`](github-job-ready.zip) (use "Download raw file"). Do not unzip it.
 2. In Claude, open [Plugins](https://claude.ai/plugins), choose **Add**, then **Upload plugin**. It also accepts skill ZIPs.
 3. If your account shows **Customize > Skills** instead, upload the ZIP there.
 4. Check the skill is turned on.
@@ -63,7 +63,7 @@ On a work or school account, your administrator may need to allow this.
 ## Use
 Start a new chat, attach your CV and write, for example:
 
-> Use github-hiring-review. My GitHub username is YOUR-USERNAME and I want junior back-end roles.
+> Use github-job-ready. My GitHub username is YOUR-USERNAME and I want junior back-end roles.
 
 ## Signing in
 You sign in to GitHub yourself, in the browser or its sign-in prompt. **Never type a password, code or token into the chat.**
@@ -74,7 +74,7 @@ You sign in to GitHub yourself, in the browser or its sign-in prompt. **Never ty
 - If Claude reports a leaked key or password, revoke it. Deleting the file is not enough.
 - Scores are a judgement, not a measurement, and do not promise interviews or offers.
 
-## Peer testing
+## Feedback
 Please tell us:
 - Which kind of profile and role you tried
 - Where Claude guessed or got a fact wrong
@@ -82,4 +82,4 @@ Please tell us:
 - Where you got stuck
 - What the report was missing
 
-Open an issue or message the owner. Do not include passwords, keys, your CV or private code in feedback. Maintainers: see [`test-cases.md`](github-hiring-review/references/test-cases.md).
+Open an issue or message the owner. Do not include passwords, keys, your CV or private code in feedback. Maintainers: see [`test-cases.md`](github-job-ready/references/test-cases.md).

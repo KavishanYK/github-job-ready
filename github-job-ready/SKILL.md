@@ -1,5 +1,5 @@
 ---
-name: github-hiring-review
+name: github-job-ready
 description: Use when someone wants their GitHub reviewed, rated or optimised to get hired, or asks which job level their GitHub and CV fit.
 ---
 
