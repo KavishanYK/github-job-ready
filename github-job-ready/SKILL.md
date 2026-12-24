@@ -64,7 +64,13 @@ Before making a repo private, check for deployments that pull from it, GitHub Pa
 Reload the live profile and confirm each change. Give before and after scores, strengths, gaps, changes made, and next steps. Say plainly what is still unpublished.
 
 ## 8. Job fit
-Using GitHub and CV together, say which roles and levels fit (graduate, junior, mid, senior) and why. Flag CV problems: missing projects, mismatched dates, unclear work-rights wording.
+Using GitHub and CV together, say which roles and levels fit (graduate, junior, mid, senior) and why.
+
+- Graduate, entry or junior: little or no paid experience in this kind of work, or has not yet owned features from start to release
+- Mid: paid experience and has owned features through to release
+- Senior: several years of production work, leading system design and mentoring
+
+Judge each kind of role separately. Say that employers define levels differently. Flag CV problems: missing projects, mismatched dates, unclear work-rights wording.
 
 ## Rules
 - Use only facts the person or their files give. Never invent metrics, roles or experience.

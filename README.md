@@ -37,6 +37,72 @@ Your CV + goals  →  Review and score  →  Risk check  →  Plan
 | 6 | Check your profile | Re-scores it and reports what's left |
 | 7 | Choose where to apply | Suggests roles, levels and CV fixes |
 
+## How Claude decides
+
+### 1. Can Claude make the changes?
+```mermaid
+flowchart TD
+    A{Is a browser available?} -- No --> B[You get the text and steps to apply yourself]
+    A -- Yes --> C[You sign in to GitHub yourself]
+    C --> D{Is it the account you named?}
+    D -- No --> E[Stop and check with you]
+    D -- Yes --> F[Claude can make approved changes]
+```
+
+### 2. Should a project be featured?
+```mermaid
+flowchart TD
+    A{Are you allowed to publish it?} -- "No or unsure" --> X[Not featured]
+    A -- Yes --> B{Is the source code really there?}
+    B -- No --> Y[Flagged as a gap to fix first]
+    B -- Yes --> C{Does it fit your target role?}
+    C -- Yes --> D[Featured, with your own part stated]
+    C -- No --> E[Listed under other work]
+```
+
+### 3. What happens when a risk is found?
+```mermaid
+flowchart TD
+    A[Risk found] --> B[Reported to you privately]
+    B --> C{What kind?}
+    C -- "Key or password" --> D[Revoke it. Deleting is not enough]
+    C -- "Material you may not share" --> E[Do not feature it]
+    C -- "Weak security or broken repo" --> F[Suggest a fix]
+```
+
+### 4. Does a change need your approval?
+```mermaid
+flowchart TD
+    A{Public or hard to undo?} -- No --> B[Prepared as a draft for you to see]
+    A -- Yes --> C[Claude shows the change, side effects and how to undo it]
+    C --> D{Do you say yes?}
+    D -- No --> E[Nothing changes]
+    D -- Yes --> F[Applied, then checked on the live page]
+```
+
+### 5. How is the score worked out?
+```mermaid
+flowchart TD
+    A[Eight areas scored 1 to 10] --> B[Weighted for your target role]
+    B --> C{Secret or private material exposed?}
+    C -- Yes --> D[Overall score capped at 5 until fixed]
+    C -- No --> E[Weighted average, to the nearest half point]
+```
+
+### 6. Which job level fits?
+```mermaid
+flowchart TD
+    A[GitHub and CV read together] --> B{Paid experience in this kind of work?}
+    B -- "Little or none" --> C[Graduate, entry or junior]
+    B -- Some --> D{Has owned features from start to release?}
+    D -- "Not yet" --> C
+    D -- Yes --> E{Has led system design and mentored others over several years?}
+    E -- No --> F[Mid level]
+    E -- Yes --> G[Senior]
+```
+
+Levels are a guide. Employers define them differently.
+
 ## What you get
 - A before and after score
 - A list of strengths, gaps and risks
@@ -83,3 +149,6 @@ Please tell us:
 - What the report was missing
 
 Open an issue or message the owner. Do not include passwords, keys, your CV or private code in feedback. Maintainers: see [`test-cases.md`](github-job-ready/references/test-cases.md).
+
+## Licence
+[MIT](LICENSE)
